@@ -1,6 +1,11 @@
+
+***
+
 * [The Real-Time](#RealTime)
-* [The Night before](#NightBefore)
+* [The Night Before](#NightBefore)
 * [The Big Job](#BigJob)
+
+***
 
 1. The real-time<a name="RealTime"></a>
   * A 12 year old student with low-vision in France scans a handout exercise given by his teacher. 
