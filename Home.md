@@ -10,7 +10,7 @@ A collaborative web-tool that facilitates the transformation of printed document
 * The student gets his transcribed, ahem upscribed, document in minutes and continues on with the exercise.
 * With enough eyes, everyone can read.
 
-* [[The FAQ[the_faq]]]
+* [[The FAQ|the_faq]]]
 * Why transformation ? 
   * Because the world is going digital but there is a risk that so much existing material gets left behind
   * Because so much existing material is not accessible for the print-challenged. 
