@@ -1,4 +1,5 @@
-# Upscribe : transcribing all the printed material in the world to rich accessible formats
+# Upscribe : Transcribe 2.0.
+ all the printed material in the world to rich accessible formats
 
 A collaborative web-tool that facilitates the transformation of printed documents (graphics/pdf) to epub format, the standard for electronic books.
 
