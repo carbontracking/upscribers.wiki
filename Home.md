@@ -1,5 +1,14 @@
 # Transcribe ? No, upscribe !
 
+A collaborative web-tool that facilitates the transformation of static formats (graphics/pdf) to epub format, the standard for electronic books.
+
+* Why transformation ? 
+** Because the world is going digital but there is a risk that so much existing material gets left behind
+** Because so much existing material is not accessible for the print-challenged. 
+*** By print-challenged we mean those who are unable to read, or have difficulty reading, printed materials (Low-vision/Learning disabilities (dyslexia)/Neuro-motor)
+* Why a collaborative webtool ? 
+** Because this is for everybody, everyone can benfit , everyone can contribute.
+* Why epub ?
 A web application that makes school better for print-challenged kids (and all the others too). By print-challenged we mean those who are unable to read, or have difficulty reading, printed materials
 * Low-vision
 * Learning disabilities (dyslexia)
