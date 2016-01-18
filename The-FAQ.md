@@ -8,7 +8,7 @@
 
 ### Isn't someone already doing this ??
   * Well, no.
-  * The is the Scripto project but it's got the following flaws 
+  * There is the [Scripto project](http://scripto.org) but it's got the following flaws 
     * No OCR, it just makes graphics files available
     * No epub/html fomrats.Transcription is done in MediaWiki format.
     * No audio generation
