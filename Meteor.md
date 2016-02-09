@@ -6,3 +6,4 @@
 * meteor -p $IP:$PORT (to start up the app in cloud9)
 * meteor deploy upscribers.meteor.com
 * meteor deploy --delete upscribers.meteor.com
+* meteor remove insecure
