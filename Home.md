@@ -6,8 +6,8 @@
 
 * Why transformation ? 
   * Because so much existing material is not accessible for the print-challenged. 
-    * By print-challenged we mean those who are unable to read, or have difficulty reading, printed materials
-    * Because the world is going digital but there is a risk that so much existing material gets left behind (Low-vision / Learning disabilities (dyslexia)/Neuro-motor)
+    * By print-challenged we mean those who are unable to read, or have difficulty reading, printed materials, (Low-vision / Learning disabilities e.g. dyslexia / Neuro-motor )
+    * Because the world is going digital but there is a risk that so much existing material gets left behind 
 
 * Why a collaborative webtool ? 
   * Because this is for everybody, everyone can benfit , everyone can contribute.
