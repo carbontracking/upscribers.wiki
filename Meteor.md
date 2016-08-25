@@ -8,7 +8,7 @@
 * meteor deploy upscribers.meteor.com
 * meteor deploy --delete upscribers.meteor.com
 * meteor remove insecure
-* [Google OAUTH configuration
+* Google OAUTH configuration
   * From c9.io CLI
     * meteor add accounts-google
     * export ROOT_URL='https://ecles-weekends-carbontracking.c9users.io'
