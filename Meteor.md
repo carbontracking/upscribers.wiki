@@ -8,12 +8,12 @@
 * meteor deploy upscribers.meteor.com
 * meteor deploy --delete upscribers.meteor.com
 * meteor remove insecure
-* [Google OAUTH Client configuration](https://console.developers.google.com/apis/credentials/oauthclient/436367301742-vr4jpv3bdqi87qe6qbu1ir7jajd8bu9j.apps.googleusercontent.com?project=ecles-141410)
+* [Google OAUTH configuration
   * From c9.io CLI
     * meteor add accounts-google
     * export ROOT_URL='https://ecles-weekends-carbontracking.c9users.io'
     * This is what is entered on the command line in c9.io to correspond with the Authorised JavaScript origins in 
 https://ecles-weekends-carbontracking.c9users.io/
-  * On Google OAUTH
+  * On [Google OAUTH client configuration](https://console.developers.google.com/apis/credentials/oauthclient/436367301742-vr4jpv3bdqi87qe6qbu1ir7jajd8bu9j.apps.googleusercontent.com?project=ecles-141410)
     * Authorised JavaScript origins = https://ecles-weekends-carbontracking.c9users.io
     * Authorised redirect URIs = https://ecles-weekends-carbontracking.c9users.io/_oauth/google
