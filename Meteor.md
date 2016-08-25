@@ -7,7 +7,8 @@
 * meteor -p $IP:$PORT (to start up the app in cloud9)
 * meteor deploy upscribers.meteor.com
 * meteor deploy --delete upscribers.meteor.com
-* meteor remove insecure
+* meteor remove insecure  
+
 ## Google OAUTH configuration #
   * From c9.io CLI
     * meteor add accounts-google
@@ -16,7 +17,8 @@
 https://ecles-weekends-carbontracking.c9users.io/
   * On [Google OAUTH client configuration](https://console.developers.google.com/apis/credentials/oauthclient/436367301742-vr4jpv3bdqi87qe6qbu1ir7jajd8bu9j.apps.googleusercontent.com?project=ecles-141410)
     * Authorised JavaScript origins = https://ecles-weekends-carbontracking.c9users.io
-    * Authorised redirect URIs = https://ecles-weekends-carbontracking.c9users.io/_oauth/google
+    * Authorised redirect URIs = https://ecles-weekends-carbontracking.c9users.io/_oauth/google  
+
 ## Using mongo shell #
 * From a command shell, once the app is running do
   * meteor mongo
