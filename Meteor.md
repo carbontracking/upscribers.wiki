@@ -8,3 +8,6 @@
 * meteor deploy upscribers.meteor.com
 * meteor deploy --delete upscribers.meteor.com
 * meteor remove insecure
+* export ROOT_URL='https://ecles-weekends-carbontracking.c9users.io'
+** This is what is entered on the command line to correspond with the Authorised JavaScript origins in [Google OAUTH Client configuration](https://console.developers.google.com/apis/credentials/oauthclient/436367301742-vr4jpv3bdqi87qe6qbu1ir7jajd8bu9j.apps.googleusercontent.com?project=ecles-141410)
+https://ecles-weekends-carbontracking.c9users.io/
