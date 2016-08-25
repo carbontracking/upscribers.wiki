@@ -8,7 +8,7 @@
 * meteor deploy upscribers.meteor.com
 * meteor deploy --delete upscribers.meteor.com
 * meteor remove insecure
-* Google OAUTH configuration
+## Google OAUTH configuration
   * From c9.io CLI
     * meteor add accounts-google
     * export ROOT_URL='https://ecles-weekends-carbontracking.c9users.io'
@@ -17,3 +17,7 @@ https://ecles-weekends-carbontracking.c9users.io/
   * On [Google OAUTH client configuration](https://console.developers.google.com/apis/credentials/oauthclient/436367301742-vr4jpv3bdqi87qe6qbu1ir7jajd8bu9j.apps.googleusercontent.com?project=ecles-141410)
     * Authorised JavaScript origins = https://ecles-weekends-carbontracking.c9users.io
     * Authorised redirect URIs = https://ecles-weekends-carbontracking.c9users.io/_oauth/google
+## Using mongo shell
+* From a command shell, once the app is running do
+  * meteor mongo
+  * this puts you in the mongo shell of the local webapp, now all the [mongo shell comands](https://docs.mongodb.com/manual/reference/mongo-shell/) can be run
