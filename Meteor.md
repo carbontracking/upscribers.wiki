@@ -23,3 +23,4 @@ https://ecles-weekends-carbontracking.c9users.io/
 * From a command shell, once the app is running do
   * meteor mongo
   * this puts you in the mongo shell of the local webapp, now all the [mongo shell comands](https://docs.mongodb.com/manual/reference/mongo-shell/) can be run
+    * show collections (this will list all collections)
