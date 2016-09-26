@@ -28,7 +28,8 @@ https://ecles-weekends-carbontracking.c9users.io/
     * db.users.find()
       * [List of operators](https://docs.mongodb.com/manual/reference/operator/query/) e.g. $eq, $gt,
       * NOTE that if you need to search in an array then you need to use the $elemMatch operator, e.g.
-    db.users.find({emails : { $elemMatch : { "address":"colm@1.com" }}})
+
+        db.users.find({emails : { $elemMatch : { "address":"colm@1.com" }}})
         * This is from an example where you have { "emails" : [ { "address" : "colm@1.com", "verified" : false } ] }
     * db.lieux.insert({'name' : 'La Foret de Bouconne'});
     * db.lieux.update({ "_id" : ObjectId("57e8e9b842be9e0fb0915d7d")},{'name' : 'La Foray','GoogleRef' : 'x, y et z'});
