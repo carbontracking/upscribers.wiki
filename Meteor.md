@@ -26,7 +26,7 @@ https://ecles-weekends-carbontracking.c9users.io/
     * now all the [mongo shell comands](https://docs.mongodb.com/manual/reference/mongo-shell/) can be run
     * show collections (this will list all collections)
     * db.users.find()
-      * https://docs.mongodb.com/manual/reference/operator/query/
+      * [List of operators](https://docs.mongodb.com/manual/reference/operator/query/) e.g. $eq, $gt,
       * NOTE that if you need to search in an array then you need to use the $elemMatch operator, e.g. db.users.find({emails : { $elemMatch : { "address":"colm@1.com" }}})
         * This is from an example where you have { "emails" : [ { "address" : "colm@1.com", "verified" : false } ] }
     * db.lieux.insert({'name' : 'La Foret de Bouconne'});
