@@ -26,6 +26,7 @@ https://ecles-weekends-carbontracking.c9users.io/
     * now all the [mongo shell comands](https://docs.mongodb.com/manual/reference/mongo-shell/) can be run
     * show collections (this will list all collections)
     * db.users.find()
+      * https://docs.mongodb.com/manual/reference/operator/query/
     * db.lieux.insert({'name' : 'La Foret de Bouconne'});
     * db.lieux.update({ "_id" : ObjectId("57e8e9b842be9e0fb0915d7d")},{'name' : 'La Foray','GoogleRef' : 'x, y et z'});
       * This will update the entry referred to by _id. Note that you need to specify all fields in the second part, otherwise it will remove all non-referenced fields
