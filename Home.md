@@ -2,13 +2,15 @@
 * With enough eyes, everyone can read.
 
 ## What it is ?
-* A collaborative web-tool that facilitates the transformation of printed documents (graphics/pdf) to epub format, the standard for electronic books.
+* A collaborative web-tool that facilitates the transformation of printed documents (graphics/pdf) to html format with an option to publish to epub format, the standard for electronic books.
 * A web-app that allows 
-  * the creation of epub3 documents from scratch
-  * the collaborative transcription of existing documents/books to epub3 format with built-in OCR (Optical Character Recognition)
+  * the creation of html documents from scratch
+  * the collaborative transcription of existing documents/books to html format with built-in OCR (Optical Character Recognition)
   * the automatic generation of an synchronised audio version
   * the online reading of epub3 documents based on the [Readium](http://readium.github.io/)
 
+* Why html first ?
+  * Because the web is everywhere. Because content can be created/modified directly without having the overhead of the epub3 wrapper
 * Why epub3 ?
   * Because [epub3](http://www.idpf.org/epub/30/spec/epub30-overview.html), is the standard for e-books and is compatible with all modern e-book readers, it's the future of electronic publishing, have a look [here](This has to go somewhere) to feel the power
   * epub3 documents allow simple navigation by line, by paragraph, by chapter bringing true accessibility to the print-challenged.
