@@ -24,6 +24,7 @@
   * the automatic generation of an synchronised audio version
   * the online reading of epub3 documents based on the [Readium](http://readium.github.io/)
 
+##Why ?##
 * Why html first ?
   * Because the web is everywhere. Because content can be created/modified directly without having the overhead of the epub3 wrapper
 * Why epub3 ?
