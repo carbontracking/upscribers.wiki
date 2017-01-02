@@ -3,15 +3,15 @@
 
 ## What it is ?
 * A suite of tools to facilitate the transition to accessible html format
-  * An online editor (**UpEditor**) for the creation of html files. 
+  * An online editor [[UpEditor]] for the creation of html files. 
     * This editor integrates an OCR engine for use with clipboard contents.
     * After editing, the content is parsed/modifed to augment navigation, e.g. wrapping phrases in span element
-  * A browser extension (**UpBrowser**) that allow the easy navigation and TTS of a html file
+  * A browser extension [[UpBrowser]] that allow the easy navigation and TTS of a html file
     * This would be an extension to the Firefox Reader function or the Google Chrome Reader function.
     * Navigation by keyboard would be simplified and enhanced
-  * A browser extension (**UpFixer**) that allow the enhancement of pre-existing webpages
+  * A browser extension [[UpFixer]] that allow the enhancement of pre-existing webpages
     * For example, one user can define the rules which will improves the accessibility of lemonde.fr articles so that they can be easily consulted by the UPbrowser
-  * A CMS that allows the storage of multiple documents for a user (**UpStore**)
+  * A CMS that allows the storage of multiple documents for a user [[UpStore]]
     * This covers all formats from an input pdf/docx/jpeg to the final html/epub3 file
     * Integrates the sharing of documents
     * Heavily based on the tagging of documents
