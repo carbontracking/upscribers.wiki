@@ -4,7 +4,7 @@
 ## What it is ?
 * A suite of tools to facilitate the transition to accessible html format
   * An online editor [[UpEditor]] for the creation of html files. 
-    * This editor integrates an OCR engine for use with clipboard contents.
+    * Integrates an OCR engine for use with clipboard contents.
     * After editing, the content is parsed/modifed to augment navigation, e.g. wrapping phrases in span element
   * A browser extension [[UpBrowser]] that allow the easy navigation and TTS of a html file
     * This would be an extension to the Firefox Reader function or the Google Chrome Reader function.
