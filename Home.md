@@ -2,7 +2,7 @@
 * With enough eyes, everyone can read.
 
 ## What it is ?
-* A suite of tools to facilitate the transition to accessible html format
+* A set of collaborative web-tools to facilitate the creation of transition to accessible html format
   * [[UpBrowser]], an enhanced browsing context that provides the non-visual browsing of a webpage
   * [[UpEditor]], an online editor for the creation of well structured webpages that can be easily read by UpBrowser. 
   * [[UpStore]], a CMS that allows users to store/share/upscribe documents 
