@@ -5,7 +5,7 @@
 * A suite of tools to facilitate the transition to accessible html format
   * [[UpBrowser]], an enhanced browsing context that provides the non-visual browsing of a webpage
   * [[UpEditor]], an online editor for the creation of well structured webpages that can be easily read by UpBrowser. 
-  * [[UpStore]], a CMS that allows the storage of multiple documents for a user 
+  * [[UpStore]], a CMS that allows users to store/share/upscribe documents 
     * This covers all formats from an input pdf/docx/jpeg to the final html/epub3 file
     * UpStore is an entry point to UpEditor, i.e. any imported document can be upscribed in UpEditor and the link between original and upscribed document is maintained.
     * Integrates the sharing and collaborative editing of documents
