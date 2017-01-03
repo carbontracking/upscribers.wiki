@@ -1,4 +1,4 @@
-# UpBrowser
+#UpBrowser
 
 * UpBrowser is an enhanced browsing context that provides the non-visual browsing of a webpage with the following core functions
   * keyboard navigation of the webpage contents, i.e. next/previous sentence, next/previous header, move up/down header level
@@ -7,20 +7,20 @@
   * highlighting of the current sentence
   * TTS of the current sentence 
 
-## Implementation ##
+##Implementation
 * It is crucial that sentence by sentence navigation is provided. 
   * This will involve parsing the original html to provide some kind of markup that identifies sentences. 
   * **QUESTION** : If it's so crucial, then whay hasn't ChromeVox or NVDA implemented it ??
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 
-## References ## 
+##References
 * Reader View
   * This would be an extension to the [Firefox Reader View](https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages) mode or the Google Chrome Reader function.
   * The actual JS code used by Firefox Reader View is [Readability.js](https://github.com/mozilla/readability)
   * There is a good discussion on how the readibility.js rules are applied [here](http://stackoverflow.com/questions/30661650/how-does-firefox-reader-view-operate-ff-version-38-0-5).
   * The discussion seems to indicate that a `para` element must have at least 516 characters in 7 words inside the text which will pose problems for the using Reader View (this may be the dealbreaker that obliges to make an extension that provides alot of the functionality of Reader)
 
-## Using UpBrowser
+##Using UpBrowser
 * UpBrowser can either be activated in the following ways
   1. When browsing any html page from upscribers
   1. On any webpage once the corresponding Firefox extension is installed
