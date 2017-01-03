@@ -3,12 +3,14 @@
 * UpBrowser is an enhanced browsing context that provides the non-visual browsing of a webpage with the following core functions
   * keyboard navigation of the webpage contents, i.e. next/previous sentence, next/previous header, move up/down header level
     * NVDA [provides examples](http://webaim.org/resources/shortcuts/nvda) of these kind of keyboard shortcuts. Note that NVDA does not recognise phrases as such, but lines (I haven't tested this myself, just going on the shortcuts)
+    * Here a [ChromeVox](http://www.chromevox.com/keyboard_shortcuts.html) examples of keyboard shortcuts. Again, sentence level navigation does not seem to exist
   * highlighting of the current sentence
   * TTS of the current sentence 
 
 ## Implementation ##
 * It is crucial that sentence by sentence navigation is provided. 
   * This will involve parsing the original html to provide some kind of markup that identifies sentences. 
+  * **QUESTION** : If it's so crucial, then whay hasn't ChromeVox or NVDA implemented it ??
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 
 ## References ## 
