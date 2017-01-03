@@ -2,7 +2,7 @@
 
 * UpBrowser is an enhanced browsing context that provides the non-visual browsing of a webpage with the following core functions
   * keyboard navigation of the webpage contents, i.e. next/previous sentence, next/previous header, move up/down header level
-    * NVDA [provides examples](http://webaim.org/resources/shortcuts/nvda) of these kind of keyboard shortcuts
+    * NVDA [provides examples](http://webaim.org/resources/shortcuts/nvda) of these kind of keyboard shortcuts. Note that NVDA does not recognise phrases as such, but lines (I haven't tested this myself, just going on the shortcuts)
   * highlighting of the current sentence
   * TTS of the current sentence 
 
