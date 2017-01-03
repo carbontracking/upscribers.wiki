@@ -6,10 +6,6 @@
   * [[UpBrowser]], an enhanced browsing context that provides the non-visual browsing of a webpage
   * [[UpEditor]], an online editor for the creation of well structured webpages that can be easily read by UpBrowser. 
   * [[UpStore]], a CMS that allows users to store/share/upscribe documents 
-    * This covers all formats from an input pdf/docx/jpeg to the final html/epub3 file
-    * UpStore is an entry point to UpEditor, i.e. any imported document can be upscribed in UpEditor and the link between original and upscribed document is maintained.
-    * Integrates the sharing and collaborative editing of documents
-    * Makes heavy use of tagging of documents for navigation within UpStore
   * [[UpFixer]], a browser extension that allow the enhancement of pre-existing webpages
     * For example, one user can define the rules which will improves the accessibility of lemonde.fr articles so that they can be easily consulted by the UpBrowser
 
