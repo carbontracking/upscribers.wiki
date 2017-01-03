@@ -3,19 +3,15 @@
 
 ## What it is ?
 * A suite of tools to facilitate the transition to accessible html format
-  * [[UpBrowser]], a browser context that allow the easy navigation and TTS of a html file
-    * This would be an extension to the Firefox Reader function or the Google Chrome Reader function.
-    * Navigation by keyboard would be simplified and enhanced
-  * An online editor [[UpEditor]] for the creation of html files. 
-    * Integrates an OCR engine for use with clipboard contents.
-    * After editing, the content is parsed/modifed to augment navigation, e.g. wrapping phrases in span element
-
-  * A browser extension [[UpFixer]] that allow the enhancement of pre-existing webpages
-    * For example, one user can define the rules which will improves the accessibility of lemonde.fr articles so that they can be easily consulted by the UPbrowser
-  * A CMS that allows the storage of multiple documents for a user [[UpStore]]
+  * [[UpBrowser]], an enhanced browsing context that provides the non-visual browsing of a webpage
+  * [[UpEditor]], an online editor for the creation of well structured webpages that can be easily read by UpBrowser. 
+  * [[UpStore]], a CMS that allows the storage of multiple documents for a user 
     * This covers all formats from an input pdf/docx/jpeg to the final html/epub3 file
-    * Integrates the sharing of documents
-    * Heavily based on the tagging of documents
+    * UpStore is an entry point to UpEditor, i.e. any imported document can be upscribed in UpEditor and the link between original and upscribed document is maintained.
+    * Integrates the sharing and collaborative editing of documents
+    * Makes heavy use of tagging of documents for navigation within UpStore
+  * [[UpFixer]], a browser extension that allow the enhancement of pre-existing webpages
+    * For example, one user can define the rules which will improves the accessibility of lemonde.fr articles so that they can be easily consulted by the UpBrowser
 
 ## What it is ? (Previous)
 * A collaborative web-tool that facilitates the transformation of printed documents (graphics/pdf) to html format with an option to publish to epub format, the standard for electronic books.
