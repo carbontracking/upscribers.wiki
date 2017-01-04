@@ -7,3 +7,8 @@
   * Ensures that the html file is ready for the keyboard navigation provided by [[UpBrowser]]
   * Text is parsed to ensure that individual phrases are identified 
 * The editor also integrates a simplified SVG editor, similar to [boxy.svg](https://boxy-svg.com/) which is, I believe, based on [svg-edit](https://github.com/SVG-Edit/svgedit)
+
+#Entry Points
+* From UpStore, to begin the transcription of an imported document/image
+* From UpStore in a Create new scenario
+* From UpBrowser, on double-clicking on any part of the webpage
