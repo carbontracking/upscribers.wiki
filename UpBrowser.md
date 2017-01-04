@@ -11,6 +11,9 @@
 * It is crucial that sentence by sentence navigation is provided. 
   * This will involve parsing the original html to provide some kind of markup that identifies sentences. 
   * **QUESTION** : If it's so crucial, then whay hasn't ChromeVox or NVDA implemented it ??
+  * Because "Sentence Boundary Detection" is damn hard. (All About NLP Natural Language Processing and tokenizing)
+    * https://github.com/Tessmore/sbd
+    * https://github.com/fwonkas/highlight
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 
 ##References
