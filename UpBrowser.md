@@ -14,6 +14,7 @@
   * Because "Sentence Boundary Detection" is damn hard. (All About NLP Natural Language Processing and tokenizing)
     * https://github.com/Tessmore/sbd
     * https://github.com/fwonkas/highlight
+    * http://www.aclweb.org/anthology/C12-2096 (Academic paper)
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 
 ##References
