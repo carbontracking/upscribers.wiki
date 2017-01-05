@@ -29,14 +29,6 @@
   * Because epub3 allows adding an audio layer (also called a media overlay) so that every epub3 document is instantly available in audio
   * Because
 
-
-
 * Have a look at some [[usecases|Usecases]]
 * [[The FAQ|The-FAQ]]
-
-### Accessibility enhancements are
-* Font size/color, background color adapted per student
-* Text-highlighting as student moves through text
-* Text-To-Speech with highlighting
-* Enhanced navigation by keyboard (and other enhanced accessibility input devices)
 
