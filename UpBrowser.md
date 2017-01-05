@@ -24,6 +24,7 @@
       * http://www.aclweb.org/anthology/C12-2096 (Academic paper)
       * http://stackoverflow.com/questions/11655175/sentence-boundary-detection-in-html
   * Note that sentence (boundary) detection is already implemented in DAISY http://www.daisy.org/comment/1682
+  * https://github.com/daisy/pipeline-mod-nlp : The Daisy Pipeline 2 NLP module which provides sentence/word detection
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 
 ##References
