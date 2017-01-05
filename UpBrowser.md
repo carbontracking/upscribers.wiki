@@ -7,15 +7,22 @@
   * highlighting of the current sentence
   * TTS of the current sentence 
 
-##Implementation
+## Accessibility enhancements
+* Font size/color, background color adapted per student
+* Text-highlighting as student moves through text
+* Text-To-Speech with highlighting
+* Enhanced navigation by keyboard (and other enhanced accessibility input devices)
+* A user can define a profile that will be applied to all documents read in UpBrowser
+
+## Implementation
 * It is crucial that sentence by sentence navigation is provided. 
   * This will involve parsing the original html to provide some kind of markup that identifies sentences. 
   * **QUESTION** : If it's so crucial, then whay hasn't ChromeVox or NVDA implemented it ??
-  * Because "Sentence Boundary Detection" is damn hard. (All About NLP Natural Language Processing and tokenizing)
-    * https://github.com/Tessmore/sbd
-    * https://github.com/fwonkas/highlight
-    * http://www.aclweb.org/anthology/C12-2096 (Academic paper)
-    * http://stackoverflow.com/questions/11655175/sentence-boundary-detection-in-html
+    * Because "Sentence Boundary Detection" is damn hard. (All About NLP Natural Language Processing and tokenizing)
+      * https://github.com/Tessmore/sbd
+      * https://github.com/fwonkas/highlight
+      * http://www.aclweb.org/anthology/C12-2096 (Academic paper)
+      * http://stackoverflow.com/questions/11655175/sentence-boundary-detection-in-html
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 
 ##References
