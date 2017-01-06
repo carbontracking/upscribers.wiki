@@ -13,5 +13,8 @@
 * All dev. committed to github (allow tracking of progress during the codefest)
 
 # Competitors
-* Teams can be created ad-hoc on the night
+* Do we set a maximum of 8/10 teams ? 
+  * This is to allow sufficient time for presentations
+* is ther an "official" maximum team size ?
+* Teams can be created ad-hoc on the night, add a 30 minute talent contest after describing the challenges
 * individual competitors are allowed (maybe separate prize category)
