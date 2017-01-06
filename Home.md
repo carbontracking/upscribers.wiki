@@ -1,4 +1,3 @@
-[[CodeFest]]
 # Upscribe : Transcribe 2.0.
 * With enough eyes, everyone can read.
 
