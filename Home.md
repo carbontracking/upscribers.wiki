@@ -6,8 +6,13 @@
   * [[UpBrowser]], an enhanced browsing context that provides the non-visual browsing of a webpage
   * [[UpEditor]], an online editor for the creation of well structured webpages that can be easily read by UpBrowser. 
   * [[UpStore]], a CMS that allows users to store/share/upscribe documents 
-  * [[UpFixer]], a browser extension that allow the enhancement of pre-existing webpages
-    * For example, one user can define the rules which will improves the accessibility of lemonde.fr articles so that they can be easily consulted by the UpBrowser
+  * [[UpFixer]], a browser extension that improves the accessibility of existing webpages
+
+## The Case for Accessibility
+* Take from https://www.w3.org/standards/webdesign/accessibility#case
+  * It is essential that the Web be accessible in order to provide equal access and equal opportunity to people with diverse abilities. Indeed, the UN Convention on the Rights of Persons with Disabilities recognizes access to information and communications technologies, including the Web, as a basic human right.
+  * Accessibility supports social inclusion for people with disabilities as well as others, such as older people, people in rural areas, and people in developing countries.
+  * There is also a strong business case for accessibility. Accessibility overlaps with other best practices such as mobile web design, device independence, multi-modal interaction, usability, design for older users, and search engine optimization (SEO). Case studies show that accessible websites have better search results, reduced maintenance costs, and increased audience reach, among other benefits. Developing a Web Accessibility Business Case for Your Organization details the social, technical, financial, and legal benefits of web accessibility. 
 
 ## Why the need to transform existing electronic formats ,e.g. images/pdf ?
 * Why transformation ?
