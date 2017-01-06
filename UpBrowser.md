@@ -6,6 +6,7 @@
     * Here a [ChromeVox](http://www.chromevox.com/keyboard_shortcuts.html) examples of keyboard shortcuts. Again, sentence level navigation does not seem to exist
   * highlighting of the current sentence
   * TTS of the current sentence 
+  * Allows a user to set preferences such as font, font-size, color scheme
 
 ## Accessibility enhancements
 * Font size/color, background color adapted per student
