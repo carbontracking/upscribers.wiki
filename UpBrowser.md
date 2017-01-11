@@ -18,7 +18,7 @@
 ## Implementation
 * It is crucial that sentence by sentence navigation is provided. 
   * This will involve parsing the original html to provide some kind of markup that identifies sentences. 
-  * **QUESTION** : If it's so crucial, then whay hasn't ChromeVox or NVDA implemented it ??
+  * **QUESTION** : If it's so crucial, then why hasn't ChromeVox or NVDA implemented it ??
     * Because "Sentence Boundary Detection" is damn hard. (All About NLP Natural Language Processing and tokenizing)
       * https://github.com/Tessmore/sbd
       * https://github.com/fwonkas/highlight
@@ -27,7 +27,7 @@
   * Note that sentence (boundary) detection is already implemented in DAISY http://www.daisy.org/comment/1682
   * https://github.com/daisy/pipeline-mod-nlp : The Daisy Pipeline 2 NLP module which provides sentence/word detection
 * Implementation will be similar to ChromeVox, which I have never been able to get working
-* An intitial implementation could function only with headings, perhaps by generating a TOC automatically att he beginning which could then be traversed by UP/DOWN ??
+* An intitial implementation could function only with headings, perhaps by generating a TOC automatically at the beginning which could then be traversed by UP/DOWN ??
 
 ##References
 * Reader View
@@ -35,6 +35,7 @@
   * The actual JS code used by Firefox Reader View is [Readability.js](https://github.com/mozilla/readability)
   * There is a good discussion on how the readibility.js rules are applied [here](http://stackoverflow.com/questions/30661650/how-does-firefox-reader-view-operate-ff-version-38-0-5).
   * The discussion seems to indicate that a `para` element must have at least 516 characters in 7 words inside the text which will pose problems for the using Reader View (this may be the dealbreaker that obliges to make an extension that provides alot of the functionality of Reader)
+* Zen Mode in Le Monde articles, very similar to [Readability.js](https://github.com/mozilla/readability)
 
 ##Using UpBrowser
 * UpBrowser can either be activated in the following ways
