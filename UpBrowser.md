@@ -28,6 +28,8 @@
   * https://github.com/daisy/pipeline-mod-nlp : The Daisy Pipeline 2 NLP module which provides sentence/word detection
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 * An intitial implementation could function only with headings, perhaps by generating a TOC automatically at the beginning which could then be traversed by UP/DOWN ??
+* See existing [Firefox addons](https://addons.mozilla.org/en-US/firefox/tag/text%20to%20speech) which deliver TTS , some with sentence highlighting
+ * The missing feature in the addons is to implement use of the keyboard, iE.. most of them seem to need to have a paragraph selected 
 
 ##References
 * Reader View
