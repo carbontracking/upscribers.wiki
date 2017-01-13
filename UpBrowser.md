@@ -29,7 +29,12 @@
 * Implementation will be similar to ChromeVox, which I have never been able to get working
 * An intitial implementation could function only with headings, perhaps by generating a TOC automatically at the beginning which could then be traversed by UP/DOWN ??
 * See existing [Firefox addons](https://addons.mozilla.org/en-US/firefox/tag/text%20to%20speech) which deliver TTS , some with sentence highlighting
- * The missing feature in the addons is to implement use of the keyboard, iE.. most of them seem to need to have a paragraph selected 
+  * The missing feature in the addons is to implement use of the keyboard, iE.. most of them seem to need to have a paragraph selected 
+    * TTSFox https://addons.mozilla.org/en-US/firefox/addon/ttsfox/?src=search
+      * No keyboard navigation, you need to select the TTS voice to use
+      * Select text, click on add-on icon, select voice, click on speak
+    * Native Text To Speech https://addons.mozilla.org/en-US/firefox/addon/native-tts/?src=search
+      * Select text, right click, select add-on option 
 
 ##References
 * Reader View
