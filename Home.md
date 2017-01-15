@@ -1,4 +1,4 @@
-# Upscribe : Transcribe 2.0.
+# Upscribers : Transcribing to a digital world.
 * With enough eyes, everyone can read.
 
 ## What it is ?
