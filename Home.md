@@ -9,10 +9,10 @@
     * Neuro-motor diseases
   * Facilitating the transformation of printed documents (graphics/pdf) to a high accessibility html format
     *  An option to publish to epub format, the standard for electronic books.
-  * [[UpBrowser]], an enhanced browsing context that allows the non-visual browsing of a webpage
-  * [[UpEditor]], an online editor for the creation of well structured webpages that can be easily read by UpBrowser. 
-  * [[UpStore]], a CMS that allows users to store/share/upscribe documents 
-  * [[UpFixer]], a browser extension that improves the accessibility of existing webpages
+* [[UpBrowser]], an enhanced browsing context that allows the non-visual browsing of a webpage
+* [[UpEditor]], an online editor for the creation of well structured webpages that can be easily read by UpBrowser. 
+* [[UpStore]], a CMS that allows users to store/share/upscribe documents 
+* [[UpFixer]], a browser extension that improves the accessibility of existing webpages
 
 ## The Case for Accessibility
 * Taken from https://www.w3.org/standards/webdesign/accessibility#case
