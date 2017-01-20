@@ -15,6 +15,13 @@
 * [[UpStore]], a CMS that allows users to store/share/upscribe documents 
 * [[UpFixer]], a browser extension that improves the accessibility of existing webpages
 
+## That's just the start
+* Once the documents are in a structured format, then the magic begins, i.e. it's alot easier to apply further transformations to structured information
+  * navigation within the document
+  * Text to Speech
+  * convert to epub3, convert to DAISY, convert to Braille
+  * just the start....
+
 ## The Case for Accessibility
 * Taken from https://www.w3.org/standards/webdesign/accessibility#case
   * It is essential that the Web be accessible in order to provide equal access and equal opportunity to people with diverse abilities. Indeed, the UN Convention on the Rights of Persons with Disabilities recognizes access to information and communications technologies, including the Web, as a basic human right.
