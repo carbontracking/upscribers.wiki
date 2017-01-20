@@ -10,6 +10,7 @@
     * e.g. below a H1 you can only have the elements P/UL/OL/H2/IMG
 * The editor also integrates a simplified SVG editor, similar to [boxy.svg](https://boxy-svg.com/) which is, I believe, based on [svg-edit](https://github.com/SVG-Edit/svgedit)
 * The editor should also integrate [AsciiMath](http://asciimath.org/) with display handled by [MathJax](https://www.mathjax.org/) javascript library
+* The editor must display structure in a clear manner, perhaps by adding a H1/H2/H3/H4 indicating header level in the editor window
 
 #Entry Points
 * From UpStore, to begin the transcription of an imported document/image
