@@ -2,7 +2,8 @@
 * With enough eyes, everyone can read.
 
 ## What it is ?
-* A set of collaborative web-tools that make life easier for print-challenged kids (and all the others too). 
+* A set of collaborative web-tools that facilitates the transformation of printed documents (graphics/pdf) to an accessible, structured html format
+  * To goal is to make life easier for print-challenged kids (and all the others too). 
   * By print-challenged we mean those who are unable to read, or have difficulty reading, printed materials
     * Low-vision
     * Learning disabilities (dyslexia etc.)
