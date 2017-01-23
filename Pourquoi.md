@@ -1,7 +1,7 @@
 * Pourquoi ai-je créé le projet UpScribers ?
   * parce que trop d'enfants ont du mal avec un support imprimé qui est utilisé partout dans l'éducation
   * parce que les technos JS peuvent tout fournir à travers une interface web
-    * OCR / TTS  / stockage / navigation par clavier/manette / recherche
+    * OCR / WYSIWYG / TTS  / stockage / navigation par clavieret manette / recherche
     * NOINSTALL / marche partout / free&free
   * parce que ça permet le partage 
     * un document est transformé une fois et plus jamais, plus jamais
