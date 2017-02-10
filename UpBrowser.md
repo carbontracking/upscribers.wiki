@@ -6,6 +6,8 @@
     * Here a [ChromeVox](http://www.chromevox.com/keyboard_shortcuts.html) examples of keyboard shortcuts. Again, sentence level navigation does not seem to exist
   * highlighting of the current sentence
   * TTS of the current sentence 
+    * Highlight that TTS is native to Web Speech API, do a simple demo 
+    * http://codesamplez.com/programming/html5-web-speech-api
   * Allows a user to set preferences such as font, font-size, color scheme
 
 ## Accessibility enhancements
