@@ -7,6 +7,7 @@
 * TTS from Nuance something or other
 * Can output to Braille / MP3 / Text / DTB (Daisy)
 * €600
+
 # VoxiWeb
 * Facilitates the access to web sites by stripping content and keeping the bare minimum which can then be navigated with 5 keys.
   * TTS from Acapela
