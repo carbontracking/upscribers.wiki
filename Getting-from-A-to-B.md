@@ -7,5 +7,7 @@
   * Text To Speech / keyboard & joystick navigation / html => braille / html => epub
 
 # C. The Solution : Upscribers
-* A open-source suite of collaborative web-tools that creates the path from A to B
+* A open-source collaborative web-tool that creates the path from A to B
   * Storage / Transcription / Consultation
+* With enough eyes, everyone can read
+* Avec suffisamment d'yeux, tout le monde peut lire
