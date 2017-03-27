@@ -1,4 +1,4 @@
-#UpBrowser
+# UpBrowser
 
 * UpBrowser is an enhanced browsing context that provides the non-visual browsing of a webpage with the following core functions
   * keyboard navigation of the webpage contents, i.e. next/previous sentence, next/previous header, move up/down header level
@@ -37,8 +37,9 @@
       * Select text, click on add-on icon, select voice, click on speak
     * Native Text To Speech https://addons.mozilla.org/en-US/firefox/addon/native-tts/?src=search
       * Select text, right click, select add-on option 
+      * NOTE : This **does not** offer sentence/phrase highlighting
 
-##References
+## References
 * Reader View
   * This would be an extension to the [Firefox Reader View](https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages) mode or the Google Chrome Reader function.
   * The actual JS code used by Firefox Reader View is [Readability.js](https://github.com/mozilla/readability)
@@ -46,7 +47,7 @@
   * The discussion seems to indicate that a `para` element must have at least 516 characters in 7 words inside the text which will pose problems for the using Reader View (this may be the dealbreaker that obliges to make an extension that provides alot of the functionality of Reader)
 * Zen Mode in Le Monde articles, very similar to [Readability.js](https://github.com/mozilla/readability)
 
-##Using UpBrowser
+## Using UpBrowser
 * UpBrowser can either be activated in the following ways
   1. When browsing any html page from upscribers
   1. On any webpage once the corresponding Firefox extension is installed
