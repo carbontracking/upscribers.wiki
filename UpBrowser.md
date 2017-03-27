@@ -38,6 +38,8 @@
     * Native Text To Speech https://addons.mozilla.org/en-US/firefox/addon/native-tts/?src=search
       * Select text, right click, select add-on option 
       * NOTE : This **does not** offer sentence/phrase highlighting
+    * [Text-to-Speech Google™ & HTML5](https://addons.mozilla.org/en-US/firefox/addon/google-text-to-speech/?src=search) 
+      * This does a form of highlighting, it only seems to work on paragraph blocks. If there is a paragraph with multiple sentences then it will highlight individually. Not sure if this will do the job. That's why I'm writing all these separate sentence. Doesn't make much sense otherwise, does it ?
 
 ## References
 * Reader View
