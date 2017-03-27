@@ -43,10 +43,11 @@
 
 ## References
 * Reader View
-  * This would be an extension to the [Firefox Reader View](https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages) mode or the Google Chrome Reader function.
+  * We could take inspiration from [Firefox Reader View](https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages) mode or the Google Chrome Reader function.
   * The actual JS code used by Firefox Reader View is [Readability.js](https://github.com/mozilla/readability)
   * There is a good discussion on how the readibility.js rules are applied [here](http://stackoverflow.com/questions/30661650/how-does-firefox-reader-view-operate-ff-version-38-0-5).
   * The discussion seems to indicate that a `para` element must have at least 516 characters in 7 words inside the text which will pose problems for the using Reader View (this may be the dealbreaker that obliges to make an extension that provides alot of the functionality of Reader)
+  * NOTE : Firefox Reader View TTS implements 
 * Zen Mode in Le Monde articles, very similar to [Readability.js](https://github.com/mozilla/readability)
 
 ## Using UpBrowser
