@@ -10,11 +10,12 @@
   * Text is parsed to ensure that individual phrases are identified 
   * A mechanism for defining rules may be needed, perhpas a simplified subset of the HTML5 DTD
     * e.g. below a H1 you can only have the elements P/UL/OL/H2/IMG
+* The rules for the semantic structure of the webpage/document are described by [WebAIM here](http://webaim.org/techniques/semanticstructure/) 
 * The editor also integrates a simplified SVG editor, similar to [boxy.svg](https://boxy-svg.com/) which is, I believe, based on [svg-edit](https://github.com/SVG-Edit/svgedit)
 * The editor should also integrate [AsciiMath](http://asciimath.org/) with display handled by [MathJax](https://www.mathjax.org/) javascript library
 * The editor must display structure in a clear manner, perhaps by adding a H1/H2/H3/H4 indicating header level in the editor window
 
-#Entry Points
+# Entry Points
 * From UpStore, to begin the transcription of an imported document/image
 * From UpStore in a Create new scenario
 * From UpBrowser, on double-clicking on any part of the webpage
