@@ -4,7 +4,7 @@
   * keyboard navigation of the webpage contents, i.e. next/previous sentence, next/previous header, move up/down header level
     * NVDA [provides examples](http://webaim.org/resources/shortcuts/nvda) of these kind of keyboard shortcuts. Note that NVDA does not recognise phrases as such, but lines (I haven't tested this myself, just going on the shortcuts)
     * Here a [ChromeVox](http://www.chromevox.com/keyboard_shortcuts.html) examples of keyboard shortcuts. Again, sentence level navigation does not seem to exist
-    * JAWS, from Freedom Scientific, also allows [navigation by headings](https://www.freedomscientific.com/Training/Surfs-Up/Navigating.htm)
+    * JAWS, $900 from Freedom Scientific, also allows [navigation by headings](https://www.freedomscientific.com/Training/Surfs-Up/Navigating.htm)
   * highlighting of the current sentence
   * TTS of the current sentence 
     * Highlight that TTS is native to Web Speech API, do a simple demo 
