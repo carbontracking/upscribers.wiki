@@ -6,6 +6,7 @@
     * Here a [ChromeVox](http://www.chromevox.com/keyboard_shortcuts.html) examples of keyboard shortcuts. Again, sentence level navigation does not seem to exist
     * JAWS, $900 from Freedom Scientific, also allows [navigation by headings](https://www.freedomscientific.com/Training/Surfs-Up/Navigating.htm)
     * Opera Browser has [keyboard navigation built-in](http://www.opera.com/help/tutorials/nomouse/) Note, I haven't been able to get the heading navigation to work
+    * Windows 10 Narrator has a [Scan Mode](https://support.microsoft.com/en-us/help/22809/windows-10-narrator-using-scan-mode) which allows the keyboard navigation of a webpage apparently (can't get it to work) but not the TTS of the content.
   * highlighting of the current sentence
   * TTS of the current sentence 
     * Highlight that TTS is native to Web Speech API, do a simple demo 
