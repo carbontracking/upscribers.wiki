@@ -58,3 +58,6 @@
 * UpBrowser can either be activated in the following ways
   1. When browsing any html page from upscribers
   1. On any webpage once the corresponding Firefox extension is installed
+
+## Potential Technical components
+  * [Mousetrap.js](https://github.com/ccampbell/mousetrap) for handling keyboard shortcuts 
