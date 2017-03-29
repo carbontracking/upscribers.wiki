@@ -9,6 +9,7 @@
     * Highlight that TTS is native to Web Speech API, do a simple demo 
     * http://codesamplez.com/programming/html5-web-speech-api
   * Allows a user to set preferences such as font, font-size, color scheme
+* The rules for the semantic structure of the webpage/document are described by [WebAIM here](http://webaim.org/techniques/semanticstructure/) 
 
 ## Accessibility enhancements
 * Font size/color, background color adapted per student
