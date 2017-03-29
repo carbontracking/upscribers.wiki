@@ -1,4 +1,4 @@
-#UpStore
+# UpStore
 * A CMS that allows users to store/share/upscribe documents 
   * This covers all formats from an input pdf/docx/jpeg to the final html/epub3 file
     * The CMS should also include Javascript based image filters that can improve the readability of the scanned document and also improve the OCR accuracy, e.g. threshold, deskew, rotate, crop, destripe
