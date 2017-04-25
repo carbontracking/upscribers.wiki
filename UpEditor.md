@@ -2,6 +2,9 @@
 * This is the WYSIWYG editor that allows the creation of well-structured webpages that can be easily read by UpBrowser.
 * This editor integrates an OCR engine
   * This can be used when copying text sections from image/pdf files via the clipbpoard.
+  * https://onlineocr.net/
+  * http://www.free-ocr.com/ (document layout analysis is not good, i.e. it loses the flow)
+  * https://www.microsoft.com/cognitive-services/en-us/computer-vision-api (This presenrves document layout, but loses images)
 * During upscribing, the file being transcribed and be displayed in a split screen using [openseadragon](http://openseadragon.github.io/) as the image browser
   * Extra points for including crop=>OCR directly from the image view
 * The WYSIWYG allow a subset of HTML, only providing HTML elements that are relevant in a non-visual context
