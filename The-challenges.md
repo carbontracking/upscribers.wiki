@@ -1,4 +1,20 @@
 # UpStore
+* Structure Accessible
+* Télécharger documents (jpeg/png)
+* Rajouter des tags au moment de l'import
+  * Tags par défaut (utilisateur / école / classe etc.)
+* Rechercher par tags
+  * tous les documents d'histoire depuis 7 jours
+  * tous les document d'aujourdhui
+* Status Original/Upscribing/UpScribed
+* Action UpScribe
+* Partager avec d'autres utilisateurs
+  * Toute une classe
+  * Utilisateurs spécifique (amis)
+  * Droits d'écriture (partager en lecture ou en écriture)
+* Dupliquer un document partagé par quelqu'un d'autre
+* Faire un lien entre documents (précédent / suivant)
+
 * Accessible structure of all interfaces
 * Basic logon/authentication system with google/twitter/facebook logon for users
 * Upload Documents with tagging
@@ -12,6 +28,10 @@
 * Edit rights can be assigned manually or my default for a user
 
 # UpTrans
+* Transformation d'un document utilisant [CamanJS](http://camanjs.com/) e.g. threshold, deskew, rotate, crop, destripe
+* Identifier des zones d'interet (texte/graphique) et définir l'ordre
+* Envoyer vers OCR en ligne
+
 * Initial transformation of the document before manual editing
 * For text based documents, i.e. word/rtf/txt/odt/pdf-text, generate the html automatically
 * For image based documents, i.e. jpeg/png/gif/pdf-image start the OCR operation
