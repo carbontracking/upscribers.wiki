@@ -17,7 +17,7 @@
 
 # UpTrans
 * Structure Accessible
-* Transformation d'un document utilisant [CamanJS](http://camanjs.com/) e.g. threshold, deskew, rotate, crop, destripe
+* Transformation d'un document utilisant [CamanJS](http://camanjs.com/) ou [cloudinary](http://cloudinary.com/features/image_manipulation) e.g. threshold, deskew, rotate, crop, destripe
 * Identifier des zones d'interet (texte/graphique) et définir l'ordre
 * Envoyer vers OCR en ligne
   * https://onlineocr.net/
