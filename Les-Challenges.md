@@ -46,3 +46,5 @@
 * TTS
 * Surlignage de phrase en cours de lecture
 * Modifier/sauvegarder profil de consultation (police/couleurs/taille)
+* Géneration de TOC automatiquement
+* Insérer lien vers précédent/suivant
