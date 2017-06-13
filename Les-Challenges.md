@@ -44,6 +44,7 @@
     * Opera Browser has [keyboard navigation built-in](http://www.opera.com/help/tutorials/nomouse/) Note, I haven't been able to get the heading navigation to work
     * Windows 10 Narrator has a [Scan Mode](https://support.microsoft.com/en-us/help/22809/windows-10-narrator-using-scan-mode) which allows the keyboard navigation of a webpage apparently (can't get it to work) but not the TTS of the content.
 * TTS
+  * De préference avec TTS local sinon Google Translate etc.
 * Surlignage de phrase en cours de lecture
 * Modifier/sauvegarder profil de consultation (police/couleurs/taille)
 * Géneration de TOC automatiquement
