@@ -22,7 +22,8 @@
 * Envoyer vers OCR en ligne
   * https://onlineocr.net/
   * http://www.free-ocr.com/ (document layout analysis is not good, i.e. it loses the flow)
-  * https://www.microsoft.com/cognitive-services/en-us/computer-vision-api (This presenrves document layout, but loses images)
+  * https://www.microsoft.com/cognitive-services/en-us/computer-vision-api (This preserves document layout, but loses images)
+  * https://cloud.google.com/vision/ (not tried yet)
 * Sauvegarder resultat de l'OCR pour préparer la phase UpEditor
 
 
