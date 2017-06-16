@@ -34,6 +34,7 @@
   * Indiquer la structure dans l'éditeur
 * Controler la structure avant de sauvegarder
 * Intégrer [AsciiMath](http://asciimath.org/) with display handled by [MathJax](https://www.mathjax.org/) javascript library
+* intégrer la copy/paste d'une autre source texte (MS Word / Wikipedia) ou d'un image en utilisant OCR
 
 # UpBrowser
 * Accessible structure of all interfaces
