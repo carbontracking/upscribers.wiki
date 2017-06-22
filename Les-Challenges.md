@@ -37,8 +37,9 @@
 * Contrôler la structure du html généré.
   * Hn ne peut contenir que ( (P|UL|OL|IMG)*, Hn+1*)
 * Indiquer la structure dans l'éditeur
-* Intégrer [AsciiMath](http://asciimath.org/) with display handled by [MathJax](https://www.mathjax.org/) javascript library
 * Intégrer la copier/coller d'une autre source texte (MS Word / Wikipedia) ou d'un image en utilisant OCR
+* Optionnel
+  * Intégrer [AsciiMath](http://asciimath.org/) en utilisant [MathJax](https://www.mathjax.org/)
 
 # UpBrowser
 * Accessible structure of all interfaces
