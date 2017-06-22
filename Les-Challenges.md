@@ -24,6 +24,8 @@
   * https://onlineocr.net/
   * http://www.free-ocr.com/
   * https://www.microsoft.com/cognitive-services/en-us/computer-vision-api 
+* Contrôler la structure du html généré.
+  * Hn ne peut contenir que ( (P|UL|OL|IMG)*, Hn+1*)
 * Sauvegarder résultat de l'OCR pour préparer la phase UpEditor
 * Optionnel
   * Transformation d'un document utilisant [CamanJS](http://camanjs.com/) ou [cloudinary](http://cloudinary.com/features/image_manipulation) e.g. threshold, deskew, rotate, crop, destripe
@@ -32,11 +34,11 @@
 # UpEditor
 * Accessible structure of all interfaces
 * WYSIWYG editeur (scope réduit)
-  * Hn ne peut contenir que P/UL/OL/Hn+1/IMG
-  * Indiquer la structure dans l'éditeur
-* Controler la structure avant de sauvegarder
+* Contrôler la structure du html généré.
+  * Hn ne peut contenir que ( (P|UL|OL|IMG)*, Hn+1*)
+* Indiquer la structure dans l'éditeur
 * Intégrer [AsciiMath](http://asciimath.org/) with display handled by [MathJax](https://www.mathjax.org/) javascript library
-* intégrer la copy/paste d'une autre source texte (MS Word / Wikipedia) ou d'un image en utilisant OCR
+* Intégrer la copier/coller d'une autre source texte (MS Word / Wikipedia) ou d'un image en utilisant OCR
 
 # UpBrowser
 * Accessible structure of all interfaces
