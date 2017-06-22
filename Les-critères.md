@@ -1,0 +1,10 @@
+* En prenant en compte le niveau d'expertise de l'équipe, juger la distance parcouru, pas forcement la solution technique finale.
+* Comment à fonctionner l'équipe ? Partage des tâches, équilibré ou pas ?
+* La taille de l'équipe. Si deux équipes fournissent le même solution technique, la plus petite marque des points en plus.
+* Les choix techniques, qu'est-ce qu'ils ont éliminé comme options ?
+* Les problèmes rencontres/surmontés
+* Est-ce qu'ils ont aidé les autres équipes ?
+* Est-ce qu'ils ont adresseé les spécifications de départ
+* Le pitch
+* Usability / documentation, est-ce que c'est facilement reutilisable ?
+* Quelles questions sans réponses, ont été identifiés ? Dans le sens de questions qui feraient avancer le projet.
