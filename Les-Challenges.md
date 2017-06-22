@@ -38,13 +38,14 @@
   * Hn ne peut contenir que ( (P|UL|OL|IMG)*, Hn+1*)
 * Indiquer la structure dans l'éditeur
 * Intégrer la copier/coller d'une autre source texte (MS Word / Wikipedia) ou d'un image en utilisant OCR
+  * Nettoyer des sources "sales" (spécifiquement tout produit MS Office)
 * Optionnel
   * Intégrer [AsciiMath](http://asciimath.org/) en utilisant [MathJax](https://www.mathjax.org/)
+  * intégrer la reconnaissance vocale (HTML5 natif)
 
 # UpBrowser
-* Accessible structure of all interfaces
 * Navigation par clavier/manette
-  * Par phrase, par H1/H2/H3/H4/H5
+  * Par phrase, par P/LI/H1/H2/H3/H4/H5
     * NVDA [provides examples](http://webaim.org/resources/shortcuts/nvda) of these kind of keyboard shortcuts. Note that NVDA does not recognise phrases as such, but lines (I haven't tested this myself, just going on the shortcuts)
     * Here a [ChromeVox](http://www.chromevox.com/keyboard_shortcuts.html) examples of keyboard shortcuts. Again, sentence level navigation does not seem to exist
     * JAWS, $900 from Freedom Scientific, also allows [navigation by headings](https://www.freedomscientific.com/Training/Surfs-Up/Navigating.htm)
@@ -54,5 +55,4 @@
   * De préference avec TTS local sinon Google Translate etc.
 * Surlignage de phrase en cours de lecture
 * Modifier/sauvegarder profil de consultation (police/couleurs/taille)
-* Géneration de TOC automatiquement
-* Insérer lien vers précédent/suivant
+* Géneration automatique de TOC
