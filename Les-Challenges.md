@@ -17,14 +17,16 @@
 
 # UpTrans
 * Structure Accessible
-* Transformation d'un document utilisant [CamanJS](http://camanjs.com/) ou [cloudinary](http://cloudinary.com/features/image_manipulation) e.g. threshold, deskew, rotate, crop, destripe
-* Identifier des zones d'interet (texte/graphique) et définir l'ordre
+* Identifier des zones d’intérêt (texte/graphique)
+* Définir l'ordre
+* Définir la structure
 * Envoyer vers OCR en ligne
   * https://onlineocr.net/
-  * http://www.free-ocr.com/ (document layout analysis is not good, i.e. it loses the flow)
-  * https://www.microsoft.com/cognitive-services/en-us/computer-vision-api (This preserves document layout, but loses images)
-  * https://cloud.google.com/vision/ (not tried yet)
-* Sauvegarder resultat de l'OCR pour préparer la phase UpEditor
+  * http://www.free-ocr.com/
+  * https://www.microsoft.com/cognitive-services/en-us/computer-vision-api 
+* Sauvegarder résultat de l'OCR pour préparer la phase UpEditor
+* Optionnel
+  * Transformation d'un document utilisant [CamanJS](http://camanjs.com/) ou [cloudinary](http://cloudinary.com/features/image_manipulation) e.g. threshold, deskew, rotate, crop, destripe
 
 
 # UpEditor
