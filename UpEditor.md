@@ -13,6 +13,7 @@
   * Text is parsed to ensure that individual phrases are identified 
   * A mechanism for defining rules may be needed, perhpas a simplified subset of the HTML5 DTD
     * e.g. below a H1 you can only have the elements P/UL/OL/H2/IMG
+  * See [Doctored.js](http://holloway.co.nz/doctored/) as and example of an XML Editor with possibility to check structure
 * The rules for the semantic structure of the webpage/document are described by [WebAIM here](http://webaim.org/techniques/semanticstructure/) 
 * The editor also integrates a simplified SVG editor, similar to [boxy.svg](https://boxy-svg.com/) which is, I believe, based on [svg-edit](https://github.com/SVG-Edit/svgedit)
 * The editor should also integrate [AsciiMath](http://asciimath.org/) with display handled by [MathJax](https://www.mathjax.org/) javascript library
