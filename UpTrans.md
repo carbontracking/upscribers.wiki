@@ -1,4 +1,5 @@
-# UpTrans : Transforms the graphic format to basic html format or even just raw text# 
+# UpTrans : Transforms image to basic html or even text
+ 
 * During upscribing, the file being transcribed and be displayed in a split screen using [openseadragon](http://openseadragon.github.io/) as the image browser
 
 ## Specs pour CodeFest
