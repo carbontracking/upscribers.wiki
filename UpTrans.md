@@ -1,0 +1,2 @@
+# UpTrans : Transforms the graphic format to basic html format or even just raw text# 
+* During upscribing, the file being transcribed and be displayed in a split screen using [openseadragon](http://openseadragon.github.io/) as the image browser
