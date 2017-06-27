@@ -17,3 +17,20 @@
 * Each "page" needs to be editable individually
 * Browsing needs to integrate the notion of next/previous page and also search by page-number
 * How to link multiple html documents together to make a "book" ?
+
+## Specs pour le CodeFest
+* Structure Accessible
+* Télécharger documents (jpeg/png)
+* Rajouter des tags au moment de l'import
+  * Tags par défaut (utilisateur / école / classe etc.)
+* Rechercher par tags
+  * tous les documents d'histoire depuis 7 jours
+  * tous les document d'aujourdhui
+* Status Original/Upscribing/UpScribed
+* Action UpScribe
+* Partager avec d'autres utilisateurs
+  * Toute une classe
+  * Utilisateurs spécifique (amis)
+  * Droits d'écriture (partager en lecture ou en écriture)
+* Dupliquer un document partagé par quelqu'un d'autre
+* Faire un lien entre documents (précédent / suivant)
