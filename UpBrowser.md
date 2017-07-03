@@ -75,3 +75,6 @@
 * Surlignage de phrase en cours de lecture
 * Modifier/sauvegarder profil de consultation (police/couleurs/taille)
 * Géneration automatique de TOC
+
+## AMIS ##
+* [AMIS reader](http://www.daisy.org/tools/580#t8)
