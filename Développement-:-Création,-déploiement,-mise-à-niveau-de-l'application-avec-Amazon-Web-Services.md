@@ -3,10 +3,12 @@
 Amazon Web Services (AWS) est une plateforme de services de cloud sécurisée qui fournit un grand nombre de services d'infrastructure, comme de la puissance de calcul, des options de stockage, des fonctions de mise en réseau et des bases de données.
 Le stockage de fichiers, de base de données, ainsi que le déploiement du site web est réalisé avec les services que AWS propose.
 
-## Création d'un utilisateur IAM et mise en préparation de la sécurité
+## Création d'un utilisateur Identity Access Management (IAM) et mise en préparation de la sécurité
+[h3 pour stratégie, rôle, utilisateur ?]
 [...]
 
-## Création d'une instance avec AWS Elastic Beanstalk
+## Création d'une instance avec Amazon Elastic Beanstalk
+[h3 pour Création, utilisation, déploiement ?]
 
 Le site web monté par Carbontracking se veut être une application que l'utilisateur peut utiliser via le navigateur. A la recherche d'une mise en place rapide compatible avec la technologie NodeJS, Elastic Beanstalk (EB) est un service AWS qui répond à ce besoin.
 
@@ -20,12 +22,18 @@ La création d'une instance se fait à partir de la console AWS, en allant sur l
      - Créer une base de données. La technologie utilisée est mySQL.
      - [Préciser sécurité maintenant ?]
 
-Note : Le seul système d'exploitation proposé et utilisé pour une configuration utilisant NodeJS est "Amazon Linux".
+Note : Le seul système d'exploitation proposé et utilisé actuellement pour une configuration utilisant NodeJS est "Amazon Linux".
 
 La validation de la page va créer le nouvel environnement configuré. Sa création et son accès peut prendre un certain temps (10 minutes au maximum).
 
-## Création d'un Bucket avec Amazon S3 et application
+## Accéder à l'instance de l'application avec Secure Shell (SSH)
+[...]
+
+## Création d'un Bucket avec Amazon Simple Storage Service (S3) et application
 [...]
 
 ## AWS CLI et AWS EB, l'interface en ligne de commande
+[...]
+
+## Utilisation de la base de données avec Amazon Relational Database Service (RDS)
 [...]
